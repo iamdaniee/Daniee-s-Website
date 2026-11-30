@@ -1,4 +1,30 @@
+/* HEADER */
+header {
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    width: 100%;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: clamp(15px, 3vw, 24px);
+}
+/* BODY */
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: black;
+    font-family: "Garamond", serif;
+}
 
+/* FOOTER */
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: clamp(12px, 3vw, 20px);
+}
 
 /* MAIN BODY */
 .mothmain {
@@ -62,7 +88,6 @@
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
-    display: cover;
     width: 0;
     overflow: hidden;
     white-space: nowrap;
